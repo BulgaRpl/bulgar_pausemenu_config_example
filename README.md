@@ -1,0 +1,2 @@
+# bulgar_pausemenu_config_example
+bulgar_pausemenu_config_example
