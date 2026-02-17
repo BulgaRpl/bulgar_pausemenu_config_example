@@ -58,7 +58,7 @@ Config.Keybinds = { -- Here you can enter your keyboard layout or command templa
     { key = "7", label = "Another Example Key" }
 }
 
--- Translation // Some translation can be found in "bulgar_pausemenu\html\index.html"
+-- Translation
 Config.Language = {
     [1] = {text = "EXAMPLE TRANSLATION",},
     [2] = {text = "EXAMPLE TRANSLATION",},
